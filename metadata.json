@@ -1,0 +1,6 @@
+{
+  "name": "Graph Coloring",
+  "description": "Interactive educational app for designing graphs and visualizing Greedy, Backtracking, and Welsh-Powell graph coloring algorithms step by step.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

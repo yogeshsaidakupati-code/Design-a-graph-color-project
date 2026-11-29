@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Graph Coloring</string>
+    <string name="hero_title">Graph Coloring Visualizer</string>
+    <string name="hero_subtitle">Explore, Understand and Visualize Graph Coloring Algorithms.</string>
+    <string name="btn_start_visualization">Start Visualization</string>
+    <string name="btn_learn_more">Learn More</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_about">About</string>
+    <string name="nav_algorithms">Algos</string>
+    <string name="nav_visualizer">Visual</string>
+    <string name="nav_applications">Apps</string>
+    <string name="nav_contact">Contact</string>
+    <string name="tutorial_title">Interactive Tutorial</string>
+    <string name="quiz_title">Graph Theory Quiz</string>
+</resources>

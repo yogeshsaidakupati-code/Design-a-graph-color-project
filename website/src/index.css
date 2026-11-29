@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+.cosmic-bg-dark {
+  background: radial-gradient(circle at 88% 12%, rgba(109, 40, 217, 0.25), transparent 42%),
+    radial-gradient(circle at 12% 78%, rgba(6, 182, 212, 0.18), transparent 44%),
+    linear-gradient(135deg, #070b18 0%, #0d1429 45%, #151238 78%, #0a1b2e 100%);
+}
+
+.cosmic-bg-light {
+  background: radial-gradient(circle at 88% 12%, rgba(139, 92, 246, 0.12), transparent 42%),
+    radial-gradient(circle at 12% 78%, rgba(6, 182, 212, 0.12), transparent 44%),
+    linear-gradient(135deg, #f3f7fd 0%, #e9eefc 52%, #e0f4fa 100%);
+}
